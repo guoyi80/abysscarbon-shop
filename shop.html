@@ -109,7 +109,7 @@
         </div>
 
         <div class="promo-rule">
-            <b>One promotion format, everywhere.</b> Every card shows list price, current price, the saving and the basis for it (launch pricing ends 30 November 2026). Freight is $29 DHL Express flat, free over $500. Nothing is labelled Bestseller, Flash Sale or Limited unless the number or the date behind it is on the same card.
+            <b>One promotion format, everywhere.</b> Every card shows list price, current price, the saving and the basis for it (compare-at is the pre-launch list price, and the saving is that list minus the price you pay today). Freight is $29 DHL Express flat, free over $500. Nothing is labelled Bestseller, Flash Sale or Limited unless the number or the date behind it is on the same card &mdash; and no card carries a countdown date that could outlive itself.
         </div>
 
         <div class="shop-layout">
@@ -219,7 +219,7 @@
                 var priceBlock = '<div class="price-line"><span class="price-now">' + money(s.price) + '</span>' +
                     (save ? '<span class="price-was">' + money(s.list) + '</span><span class="price-save">Save ' + money(save) + ' (' + pct + '%)</span>'
                           : '<span class="price-list">List price</span>') + '</div>' +
-                    '<div class="price-basis">' + (save ? (s.listNote || ('Was ' + money(s.list) + ' before launch pricing \u2014 ends ' + C.launchEnds + '.')) : 'No discount on this item \u2014 no fake countdown either.') + '</div>';
+                    '<div class="price-basis">' + (save ? (s.listNote || ('Was ' + money(s.list) + ' before launch pricing; the saving is that list minus the price you pay today.')) : 'No discount on this item \u2014 no fake countdown either.') + '</div>';
 
                 var cta = s.cta.type === 'link'
                     ? '<a class="btn" href="' + s.url + '">' + s.cta.label + '</a>'
